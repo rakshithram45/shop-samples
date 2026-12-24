@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Misu Mia | Get here before it sells out</title>
+<meta name="description" content="Italian tiramisu in Kamla Nagar, from 5:30 pm, Tuesday to Sunday. Order ahead on WhatsApp.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#e9b98a">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Chonburi&family=Sora:wght@400;700&family=Noto+Sans+Devanagari:wght@400;700&family=Noto+Sans+Telugu:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#e9b98a;--ink:#35150b;--paper:#fffaf5;--text:#35150b;--accent:#8a2b17;--on:#ffffff;--line:color-mix(in srgb,var(--text) 18%,transparent);--r:14px;--display:"Chonburi","Noto Sans Devanagari","Noto Sans Telugu",sans-serif}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{background:var(--paper);color:var(--text);font:17px/1.55 "Sora","Noto Sans Devanagari","Noto Sans Telugu",sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:var(--display);font-weight:400;line-height:1.06;text-wrap:balance}
+:lang(hi) h2,:lang(te) h2,:lang(te) h3{line-height:1.3}
+.hero h1[lang]{line-height:1.65}
+h2{font-size:clamp(34px,5vw,54px)}h3{font-size:25px}
+a{color:inherit}ul{list-style:none;padding:0}button,input,textarea{font:inherit;color:inherit}
+:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+.wrap{width:min(1180px,100% - 40px);margin-inline:auto}
+.ribbon{background:#35150b;color:#fff;font-size:14px;text-align:center;padding:8px 16px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:12px 26px;border:0;border-radius:min(var(--r),26px);background:var(--accent);color:var(--on);font-weight:700;text-decoration:none;cursor:pointer}
+.btn:hover{filter:brightness(1.12)}
+.hero{background:var(--bg);color:var(--ink);overflow:clip;position:relative}
+.hero .btn{background:#8a2b17;color:#ffffff}
+.top{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-block:20px;position:relative;z-index:2}
+.top strong{font-family:var(--display);font-weight:400;font-size:25px;line-height:1.1}
+.langs{display:flex;gap:4px}.langs button{background:none;border:0;border-radius:99px;min-height:44px;padding:6px 12px;cursor:pointer}.langs [aria-pressed=true]{background:var(--ink);color:var(--bg);font-weight:700}
+.hang .langs,.side .langs{background:var(--bg);border-radius:99px;padding:3px}
+.hero h1{font-size:clamp(44px,7.4vw,96px)}
+.hero p{font-size:20px;max-width:34em}
+.words{display:grid;gap:22px;justify-items:start;position:relative;z-index:1}
+.status{font-weight:700;font-size:16px!important;display:flex;gap:9px;align-items:center}.status::before{content:"";width:11px;height:11px;border-radius:50%;background:currentColor;flex:none}.status.is-open::before{background:#22b35e;box-shadow:0 0 0 3px #fff}
+.art svg,.art img{display:block;width:100%;height:auto}.art img{aspect-ratio:1;object-fit:cover;border-radius:var(--r)}
+.split .in,.bleed .in,.hang .in,.side .in{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(24px,5vw,72px);align-items:center}
+.split .in{padding-block:20px 64px}
+.bleed .in{min-height:620px;padding-bottom:50px}.bleed .art{width:132%;margin-block:-60px -110px}
+.hang .in{align-items:center}.hang .art{align-self:start;margin-top:-86px}.hang .art img{margin-top:86px}
+.side .in{grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);align-items:center}.side .art{order:-1;margin-top:-86px;padding-bottom:46px}.side .art img{aspect-ratio:4/5}.side .top strong{margin-left:auto}.side .top{flex-direction:row-reverse}.side .top strong{margin:0}
+.poster .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);column-gap:48px;padding-top:16px;align-items:end}.poster .words{display:contents}.poster h1{grid-column:1/-1;font-size:clamp(46px,8.8vw,118px);margin-bottom:10px}
+.poster .txt{grid-column:1;padding-bottom:64px;align-self:center}.poster .art{grid-column:2;grid-row:2;margin-bottom:-14px}
+.ground .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px;align-items:end}.ground .words{align-self:center;padding-block:30px 60px}.ground .art{margin-bottom:-2px}.ground .hero-h{text-transform:none}.ground h1{font-size:clamp(54px,8.6vw,122px);line-height:.94}
+.txt{display:grid;gap:22px;justify-items:start}
+.menu{padding-block:clamp(56px,8vw,104px)}.menu h2{margin-bottom:36px}
+.cols{display:grid;grid-template-columns:minmax(0,1fr) 370px;gap:clamp(28px,5vw,72px);align-items:start}
+.group+.group{margin-top:44px}.group h3{margin-bottom:8px}
+.group li{display:grid;grid-template-columns:minmax(0,1fr) auto 124px;gap:18px;align-items:center;padding:15px 0;border-bottom:1px solid var(--line)}
+.group li b{display:block;font-size:18px;line-height:1.3}.group li span{font-size:15px;opacity:.78}.group em{font-style:normal;font-weight:700;font-variant-numeric:tabular-nums}
+.step{display:flex;justify-content:space-between;align-items:center;min-height:44px}.step button{border:2px solid var(--accent);background:none;color:var(--accent);border-radius:min(var(--r),22px);min-height:44px;min-width:44px;font-weight:700;cursor:pointer}.step .add{width:100%;padding-inline:8px}.step button:hover,.step .on{background:var(--accent);color:var(--on)}
+.panel{background:var(--accent);color:var(--on);border-radius:var(--r);padding:28px;position:sticky;top:20px;display:grid;gap:16px}
+.panel h3{font-size:30px}.panel li{display:flex;justify-content:space-between;gap:14px;padding:4px 0}.panel ul:empty{display:none}
+.sum{display:flex;justify-content:space-between;font-weight:700;font-size:23px;border-top:2px solid;padding-top:12px}.sum[hidden]{display:none}
+.panel label{display:grid;gap:5px;font-weight:700;font-size:15px}.panel input,.panel textarea{width:100%;min-height:48px;padding:10px 13px;border:0;border-radius:min(var(--r),12px);background:#fff;color:#1c1514;font-weight:400;font-size:16px}
+.panel .btn{background:var(--on);color:var(--accent)}.two{display:grid;grid-template-columns:1fr 1fr;gap:12px}.err{font-weight:700}.err:empty{display:none}
+.photos{padding-bottom:clamp(56px,8vw,104px)}.photos div{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px;margin-top:28px}.photos img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:var(--r);display:block}
+.visit{background:var(--bg);color:var(--ink)}.visit .wrap{display:grid;grid-template-columns:1fr 1fr;gap:clamp(32px,6vw,88px);padding-block:clamp(56px,8vw,96px)}
+.visit h2{margin-bottom:20px}.visit p{font-size:20px;max-width:26em}.links{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:22px}.links a{font-weight:700;min-height:44px;display:inline-flex;align-items:center;text-underline-offset:4px}
+table{width:100%;border-collapse:collapse}td{padding:9px 0;border-bottom:1px solid color-mix(in srgb,var(--ink) 25%,transparent)}td+td{text-align:right;font-variant-numeric:tabular-nums}.today td{font-weight:700}
+footer{padding:26px 0;background:var(--bg);color:var(--ink);border-top:1px solid color-mix(in srgb,var(--ink) 25%,transparent);font-size:15px}
+.bar{display:none}
+dialog{margin:auto;border:0;border-radius:22px;padding:26px;width:min(430px,100% - 32px);color:#10231c;background:#e9dfd3}dialog::backdrop{background:#000a}dialog p{font-weight:700;margin-bottom:14px}dialog pre{white-space:pre-wrap;overflow-wrap:anywhere;font:16px/1.5 "Sora","Noto Sans Devanagari","Noto Sans Telugu",sans-serif;background:#d8fdd2;border-radius:14px 14px 3px 14px;padding:13px 15px;margin-bottom:18px}dialog button{background:#0b6b54;color:#fff;border:0;border-radius:99px;min-height:46px;padding:8px 24px;font-weight:700;cursor:pointer}
+@media(max-width:860px){
+.split .in,.bleed .in,.hang .in,.side .in,.poster .in,.ground .in,.cols,.visit .wrap{grid-template-columns:minmax(0,1fr)}
+.split .in,.bleed .in{gap:36px;padding-block:18px 44px;min-height:0}.bleed .art{width:120%;margin:0 0 -34% 4%}
+.hang .art{order:-1;margin-top:0;max-height:330px;overflow:hidden;margin-inline:-20px}.hang .art img{margin:0}.hang .art svg{margin-top:-38%}.hang .in{padding-bottom:44px}.hang .top{position:relative;z-index:3;background:var(--bg)}
+.side .art{order:0;margin:0 -20px;padding-bottom:34px;max-height:430px;overflow:hidden}.side .art svg{margin-top:-14%}.side .in{padding-top:18px}.side .top{flex-direction:row}
+.poster .in{padding-top:8px}.poster .txt,.poster .art{grid-column:1;grid-row:auto}.poster .txt{padding-bottom:20px}.ground .words{padding-block:14px 0}.ground .in{gap:20px}
+.panel{position:static}.group li{grid-template-columns:minmax(0,1fr) auto 104px;gap:12px}
+.bar{display:flex;position:fixed;inset:auto 12px 12px;z-index:9;box-shadow:0 8px 28px #0005;justify-content:space-between}.bar[hidden]{display:none}
+.hero p{font-size:18px}.top strong{font-size:22px}.langs button{padding:6px 9px;font-size:15px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<p class="ribbon">Sample design by Imram, made to show Misu Mia. Not their official website. Prices are examples.</p>
+<header class="hero split">
+  <div class="top wrap"><strong>Misu Mia</strong><div class="langs"><button type="button" lang="en" data-l="en" aria-pressed="true">English</button><button type="button" lang="hi" data-l="hi" aria-pressed="false">हिन्दी</button></div></div>
+  <div class="in wrap"><div class="words"><h1>Get here before it sells out</h1><div class="txt"><p>Italian tiramisu in Kamla Nagar, from 5:30 pm, Tuesday to Sunday. Order ahead on WhatsApp.</p><a class="btn" href="#menu" data-t="goorder">See prices</a><p class="status" id="status"></p></div></div><div class="art"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600" aria-hidden="true"><style>svg{overflow:visible}@media(prefers-reduced-motion:reduce){*{animation:none!important}}</style><ellipse cx="300" cy="534" rx="294" ry="46" fill="#9c3422"/><ellipse cx="300" cy="522" rx="294" ry="46" fill="#d9482f"/>
+      <path d="M60 440H400V514H60Z" fill="#c48a52"/><path d="M400 440L540 362V436L400 514Z" fill="#a57445"/><ellipse cx="74" cy="502" rx="4.3" ry="3.5" fill="#896139"/><ellipse cx="170" cy="463" rx="7.6" ry="3.5" fill="#896139"/><ellipse cx="228" cy="503" rx="4.0" ry="3.5" fill="#896139"/><ellipse cx="242" cy="468" rx="7.2" ry="3.5" fill="#896139"/><ellipse cx="87" cy="495" rx="9.0" ry="3.5" fill="#896139"/><ellipse cx="97" cy="481" rx="6.4" ry="3.5" fill="#896139"/><ellipse cx="174" cy="479" rx="4.8" ry="3.5" fill="#896139"/><ellipse cx="198" cy="462" rx="5.9" ry="3.5" fill="#896139"/><ellipse cx="338" cy="500" rx="9.2" ry="3.5" fill="#896139"/><ellipse cx="279" cy="453" rx="5.0" ry="3.5" fill="#896139"/><ellipse cx="151" cy="471" rx="9.5" ry="3.5" fill="#896139"/><ellipse cx="235" cy="451" rx="6.4" ry="3.5" fill="#896139"/><ellipse cx="239" cy="455" rx="7.1" ry="3.5" fill="#896139"/><ellipse cx="187" cy="455" rx="4.5" ry="3.5" fill="#896139"/><ellipse cx="168" cy="500" rx="7.2" ry="3.5" fill="#896139"/><ellipse cx="340" cy="476" rx="9.3" ry="3.5" fill="#896139"/><ellipse cx="216" cy="457" rx="7.7" ry="3.5" fill="#896139"/><ellipse cx="174" cy="483" rx="7.4" ry="3.5" fill="#896139"/><ellipse cx="87" cy="495" rx="8.7" ry="3.5" fill="#896139"/><ellipse cx="254" cy="460" rx="5.3" ry="3.5" fill="#896139"/><ellipse cx="369" cy="490" rx="6.2" ry="3.5" fill="#896139"/><ellipse cx="358" cy="466" rx="5.1" ry="3.5" fill="#896139"/><ellipse cx="107" cy="494" rx="5.4" ry="3.5" fill="#896139"/><ellipse cx="358" cy="479" rx="6.2" ry="3.5" fill="#896139"/><ellipse cx="288" cy="473" rx="4.5" ry="3.5" fill="#896139"/><ellipse cx="266" cy="497" rx="7.9" ry="3.5" fill="#896139"/><path d="M60 368H400V442H60Z" fill="#fff3dc"/><path d="M400 368L540 290V364L400 442Z" fill="#d6ccb9"/><path d="M60 296H400V370H60Z" fill="#c48a52"/><path d="M400 296L540 218V292L400 370Z" fill="#a57445"/><ellipse cx="186" cy="350" rx="9.2" ry="3.5" fill="#896139"/><ellipse cx="275" cy="351" rx="6.9" ry="3.5" fill="#896139"/><ellipse cx="79" cy="326" rx="4.1" ry="3.5" fill="#896139"/><ellipse cx="213" cy="358" rx="4.6" ry="3.5" fill="#896139"/><ellipse cx="186" cy="319" rx="7.6" ry="3.5" fill="#896139"/><ellipse cx="137" cy="324" rx="9.0" ry="3.5" fill="#896139"/><ellipse cx="336" cy="338" rx="5.6" ry="3.5" fill="#896139"/><ellipse cx="79" cy="332" rx="8.8" ry="3.5" fill="#896139"/><ellipse cx="143" cy="330" rx="4.9" ry="3.5" fill="#896139"/><ellipse cx="167" cy="334" rx="8.5" ry="3.5" fill="#896139"/><ellipse cx="176" cy="329" rx="7.8" ry="3.5" fill="#896139"/><ellipse cx="280" cy="327" rx="5.3" ry="3.5" fill="#896139"/><ellipse cx="111" cy="340" rx="6.8" ry="3.5" fill="#896139"/><ellipse cx="160" cy="353" rx="9.5" ry="3.5" fill="#896139"/><ellipse cx="331" cy="336" rx="5.0" ry="3.5" fill="#896139"/><ellipse cx="373" cy="329" rx="7.7" ry="3.5" fill="#896139"/><ellipse cx="295" cy="345" rx="7.5" ry="3.5" fill="#896139"/><ellipse cx="333" cy="307" rx="7.4" ry="3.5" fill="#896139"/><ellipse cx="376" cy="312" rx="6.7" ry="3.5" fill="#896139"/><ellipse cx="245" cy="332" rx="8.9" ry="3.5" fill="#896139"/><ellipse cx="112" cy="350" rx="5.7" ry="3.5" fill="#896139"/><ellipse cx="273" cy="332" rx="9.1" ry="3.5" fill="#896139"/><ellipse cx="110" cy="342" rx="7.1" ry="3.5" fill="#896139"/><ellipse cx="367" cy="326" rx="9.3" ry="3.5" fill="#896139"/><ellipse cx="259" cy="357" rx="8.1" ry="3.5" fill="#896139"/><ellipse cx="257" cy="356" rx="6.1" ry="3.5" fill="#896139"/><path d="M60 218H400V298H60Z" fill="#fff3dc"/><path d="M400 218L540 140V220L400 298Z" fill="#d6ccb9"/><path d="M60 442q28 22 56 0t56 0 56 0 56 0 56 0 60 0V426H60Z" fill="#fff3dc"/><path d="M60 298q28 22 56 0t56 0 56 0 56 0 56 0 60 0V282H60Z" fill="#fff3dc"/>
+      <path d="M60 218L200 140H540L400 218Z" fill="#4a2214"/><path d="M60 214H400V232q-14 16-28 2t-30 4-28-4-32 6-30-6-28 4-32-4-30 6-30-6-30 2-22-4Z" fill="#4a2214"/><path d="M400 216L540 138V156L400 236Z" fill="#381a0f"/>
+      <circle cx="333" cy="163" r="3.9" fill="#7d6056"/><circle cx="184" cy="174" r="2.1" fill="#7d6056"/><circle cx="407" cy="169" r="2.8" fill="#7d6056"/><circle cx="373" cy="158" r="2.8" fill="#7d6056"/><circle cx="340" cy="200" r="3.9" fill="#7d6056"/><circle cx="488" cy="146" r="3.0" fill="#7d6056"/><circle cx="289" cy="159" r="2.5" fill="#7d6056"/><circle cx="252" cy="204" r="1.8" fill="#7d6056"/><circle cx="459" cy="177" r="3.7" fill="#7d6056"/><circle cx="293" cy="188" r="2.5" fill="#7d6056"/><circle cx="120" cy="215" r="2.1" fill="#7d6056"/><circle cx="475" cy="170" r="3.5" fill="#7d6056"/><circle cx="286" cy="155" r="1.6" fill="#7d6056"/><circle cx="271" cy="179" r="2.8" fill="#7d6056"/><circle cx="337" cy="195" r="2.8" fill="#7d6056"/><circle cx="197" cy="200" r="3.0" fill="#7d6056"/><circle cx="188" cy="207" r="2.7" fill="#7d6056"/><circle cx="259" cy="196" r="3.9" fill="#7d6056"/><circle cx="293" cy="174" r="2.3" fill="#7d6056"/><circle cx="179" cy="166" r="3.8" fill="#7d6056"/><circle cx="271" cy="184" r="2.3" fill="#7d6056"/><circle cx="383" cy="215" r="3.6" fill="#7d6056"/><circle cx="290" cy="175" r="3.5" fill="#7d6056"/><circle cx="318" cy="148" r="1.9" fill="#7d6056"/><circle cx="336" cy="173" r="3.7" fill="#7d6056"/><circle cx="362" cy="203" r="2.4" fill="#7d6056"/><circle cx="328" cy="152" r="2.6" fill="#7d6056"/><circle cx="395" cy="169" r="2.2" fill="#7d6056"/><circle cx="263" cy="163" r="3.4" fill="#7d6056"/><circle cx="284" cy="160" r="2.0" fill="#7d6056"/><circle cx="241" cy="145" r="2.5" fill="#7d6056"/><circle cx="164" cy="167" r="1.6" fill="#7d6056"/><circle cx="382" cy="143" r="3.8" fill="#7d6056"/><circle cx="137" cy="206" r="1.7" fill="#7d6056"/><circle cx="294" cy="151" r="2.9" fill="#7d6056"/><circle cx="193" cy="148" r="2.3" fill="#7d6056"/><circle cx="252" cy="180" r="2.3" fill="#7d6056"/><circle cx="204" cy="192" r="3.0" fill="#7d6056"/><circle cx="199" cy="182" r="3.2" fill="#7d6056"/><circle cx="327" cy="196" r="1.6" fill="#7d6056"/><circle cx="267" cy="203" r="2.5" fill="#7d6056"/><circle cx="287" cy="145" r="3.0" fill="#7d6056"/><circle cx="121" cy="204" r="3.8" fill="#7d6056"/><circle cx="200" cy="183" r="1.8" fill="#7d6056"/><circle cx="305" cy="153" r="3.8" fill="#7d6056"/><circle cx="231" cy="189" r="3.1" fill="#7d6056"/><circle cx="243" cy="188" r="3.1" fill="#7d6056"/><circle cx="447" cy="169" r="1.8" fill="#7d6056"/><circle cx="490" cy="149" r="2.7" fill="#7d6056"/><circle cx="472" cy="174" r="3.3" fill="#7d6056"/><circle cx="364" cy="214" r="1.7" fill="#7d6056"/><circle cx="231" cy="199" r="3.7" fill="#7d6056"/><circle cx="165" cy="190" r="2.7" fill="#7d6056"/><circle cx="291" cy="197" r="2.9" fill="#7d6056"/><circle cx="359" cy="163" r="1.8" fill="#7d6056"/><circle cx="188" cy="178" r="3.4" fill="#7d6056"/><circle cx="89" cy="203" r="2.7" fill="#7d6056"/><circle cx="237" cy="203" r="3.6" fill="#7d6056"/><circle cx="369" cy="163" r="3.6" fill="#7d6056"/><circle cx="230" cy="165" r="2.9" fill="#7d6056"/><circle cx="222" cy="157" r="3.0" fill="#7d6056"/><circle cx="327" cy="182" r="3.6" fill="#7d6056"/><circle cx="300" cy="198" r="2.0" fill="#7d6056"/><circle cx="210" cy="211" r="3.6" fill="#7d6056"/><circle cx="201" cy="213" r="2.5" fill="#7d6056"/><circle cx="167" cy="212" r="1.7" fill="#7d6056"/><circle cx="425" cy="195" r="2.8" fill="#7d6056"/><circle cx="329" cy="200" r="3.3" fill="#7d6056"/><circle cx="458" cy="146" r="2.8" fill="#7d6056"/><circle cx="388" cy="210" r="3.1" fill="#7d6056"/><circle cx="217" cy="206" r="1.7" fill="#7d6056"/><circle cx="425" cy="162" r="1.9" fill="#7d6056"/><circle cx="160" cy="193" r="2.8" fill="#7d6056"/><circle cx="298" cy="181" r="1.9" fill="#7d6056"/><circle cx="463" cy="152" r="2.9" fill="#7d6056"/><circle cx="455" cy="152" r="3.9" fill="#7d6056"/><circle cx="146" cy="211" r="2.2" fill="#7d6056"/><circle cx="308" cy="199" r="3.7" fill="#7d6056"/><circle cx="322" cy="179" r="1.8" fill="#7d6056"/><circle cx="440" cy="191" r="2.7" fill="#7d6056"/><circle cx="415" cy="176" r="3.1" fill="#7d6056"/><circle cx="271" cy="184" r="2.1" fill="#7d6056"/><circle cx="389" cy="147" r="2.9" fill="#7d6056"/><circle cx="262" cy="153" r="3.3" fill="#7d6056"/><circle cx="258" cy="189" r="2.7" fill="#7d6056"/><circle cx="335" cy="179" r="1.8" fill="#7d6056"/><circle cx="469" cy="164" r="3.4" fill="#7d6056"/><circle cx="250" cy="179" r="3.4" fill="#7d6056"/><circle cx="264" cy="166" r="2.1" fill="#7d6056"/><circle cx="361" cy="175" r="3.9" fill="#7d6056"/>
+      <g transform="translate(232 168) scale(0.92)"><path d="M-44 14C-48-18-20-22-10-36-2-50 6-62 4-76 26-62 24-40 32-28 50-16 48 6 44 14 30 30-30 30-44 14Z" fill="#fff3dc"/><path d="M-26 6c4-20 22-22 26-46" stroke="#e0d6c2" stroke-width="6" fill="none" stroke-linecap="round"/><path d="M-6-40C2-52 6-62 4-76 20-66 22-50 26-38Z" fill="#4a2214"/></g><g transform="translate(332 166) scale(1)"><path d="M-44 14C-48-18-20-22-10-36-2-50 6-62 4-76 26-62 24-40 32-28 50-16 48 6 44 14 30 30-30 30-44 14Z" fill="#fff3dc"/><path d="M-26 6c4-20 22-22 26-46" stroke="#e0d6c2" stroke-width="6" fill="none" stroke-linecap="round"/><path d="M-6-40C2-52 6-62 4-76 20-66 22-50 26-38Z" fill="#4a2214"/></g><g transform="translate(432 166) scale(0.92)"><path d="M-44 14C-48-18-20-22-10-36-2-50 6-62 4-76 26-62 24-40 32-28 50-16 48 6 44 14 30 30-30 30-44 14Z" fill="#fff3dc"/><path d="M-26 6c4-20 22-22 26-46" stroke="#e0d6c2" stroke-width="6" fill="none" stroke-linecap="round"/><path d="M-6-40C2-52 6-62 4-76 20-66 22-50 26-38Z" fill="#4a2214"/></g><g transform="translate(500 500) rotate(20)"><ellipse rx="27" ry="18" fill="#4a2214"/><path d="M-24 3Q-8-9 2 0T24-3" stroke="#927a72" stroke-width="4" fill="none"/></g><g transform="translate(552 474) rotate(-40)"><ellipse rx="27" ry="18" fill="#4a2214"/><path d="M-24 3Q-8-9 2 0T24-3" stroke="#927a72" stroke-width="4" fill="none"/></g><g transform="translate(66 540) rotate(-15)"><ellipse rx="27" ry="18" fill="#4a2214"/><path d="M-24 3Q-8-9 2 0T24-3" stroke="#927a72" stroke-width="4" fill="none"/></g></svg></div></div>
+</header>
+<main>
+<section class="menu wrap" id="menu">
+  <h2 data-t="order">Choose what you'd like</h2>
+  <div class="cols"><div><section class="group"><h3>Tiramisu</h3><ul><li data-i="0"><div><b>Classic tiramisu</b><span>1 tub</span></div><em>₹150</em><div class="step"><button type="button" class="add" data-t="add" aria-label="Add: Classic tiramisu">Add</button></div></li><li data-i="1"><div><b>Tiramisu, box of 2</b></div><em>₹280</em><div class="step"><button type="button" class="add" data-t="add" aria-label="Add: Tiramisu, box of 2">Add</button></div></li><li data-i="2"><div><b>Tiramisu, box of 4</b></div><em>₹540</em><div class="step"><button type="button" class="add" data-t="add" aria-label="Add: Tiramisu, box of 4">Add</button></div></li></ul></section></div>
+  <form class="panel" id="panel" novalidate>
+    <h3 data-t="yourorder">Your order</h3><p id="none"></p><ul id="picked"></ul><div class="sum" id="sum" hidden><span data-t="total">Total</span><span id="total"></span></div>
+    <label><span data-t="name">Your name</span><input id="who" autocomplete="name"></label>
+    <div class=""><label><span data-t="date">For which day?</span><input id="day" type="date"></label></div>
+    <label><span data-t="note">Anything else we should know?</span><textarea id="more" rows="2"></textarea></label>
+    <p class="err" id="err" role="alert"></p><button class="btn" data-t="sendorder">Send order on WhatsApp</button>
+  </form></div>
+</section>
+
+<section class="visit"><div class="wrap">
+  <div><h2 data-t="visit">Visit us</h2><p>Kamla Nagar, opposite Hansraj, outside ICICI Bank, New Delhi</p><div class="links"><a href="https://www.google.com/maps/search/?api=1&amp;query=Misu%20Mia%2C%20Kamla%20Nagar%2C%20opposite%20Hansraj%2C%20outside%20ICICI%20Bank%2C%20New%20Delhi" target="_blank" rel="noopener" data-t="map">Open in Google Maps</a><a href="https://www.instagram.com/misumia_" target="_blank" rel="noopener">@misumia_</a></div></div>
+  <div><h2 data-t="hours">Opening hours</h2><table id="hours"></table></div>
+</div></section>
+</main>
+<footer><div class="wrap">Misu Mia</div></footer>
+<a class="btn bar" id="bar" href="#panel" hidden></a>
+<dialog id="demo"><p></p><pre></pre><button type="button" data-t="close">Close</button></dialog>
+<script>
+const S = {"items":[{"name":"Classic tiramisu","note":"1 tub","price":150},{"name":"Tiramisu, box of 2","note":"","price":280},{"name":"Tiramisu, box of 4","note":"","price":540}],"mode":"order","phone":"","name":"Misu Mia","cur":"₹","pitch":true,"langs":["en","hi"],"words":{"en":{"lang":"English","order":"Choose what you'd like","book":"Pick your services","ask":"What can we help with?","goorder":"See prices","gobook":"See prices and book","goask":"Ask us a question","yourorder":"Your order","yourbook":"Your visit","yourask":"Your question","empty":"Nothing picked yet. Tap Add on the left.","emptym":"Nothing picked yet. Tap Add above.","add":"Add","added":"Added","total":"Total","name":"Your name","date":"For which day?","time":"What time?","note":"Anything else we should know?","sendorder":"Send order on WhatsApp","sendbook":"Book on WhatsApp","sendask":"Ask on WhatsApp","opennow":"Open now","from":"{t} onwards","find":"Find us","open":"Open now, until {t}","closed":"Closed now. Opens {d} at {t}","visit":"Visit us","hours":"Opening hours","shut":"Closed","map":"Open in Google Maps","call":"Call","photos":"Photos","needname":"Add your name so we know who's asking.","needitem":"Pick at least one thing first.","hiorder":"Hello {shop}, I'd like to order:","hibook":"Hello {shop}, I'd like to book:","hiask":"Hello {shop}, I'd like to know about:","demo":"This is what {shop} would get on WhatsApp","close":"Close","more":"More","less":"Less"},"hi":{"lang":"हिन्दी","order":"जो पसंद हो चुनिए","book":"अपनी सर्विस चुनिए","ask":"हम किसमें मदद करें?","goorder":"दाम देखें","gobook":"दाम देखें और बुक करें","goask":"हमसे पूछें","yourorder":"आपका ऑर्डर","yourbook":"आपकी बुकिंग","yourask":"आपका सवाल","empty":"अभी कुछ नहीं चुना है। 'जोड़ें' दबाइए।","emptym":"अभी कुछ नहीं चुना है। 'जोड़ें' दबाइए।","add":"जोड़ें","added":"जुड़ गया","total":"कुल","name":"आपका नाम","date":"किस दिन के लिए?","time":"किस समय?","note":"और कुछ बताना है?","sendorder":"WhatsApp पर ऑर्डर भेजें","sendbook":"WhatsApp पर बुक करें","sendask":"WhatsApp पर पूछें","opennow":"अभी खुला है","from":"{t} से","find":"हमसे मिलिए","open":"अभी खुला है, {t} तक","closed":"अभी बंद है। {d} {t} बजे खुलेगा","visit":"हमारे यहाँ आइए","hours":"खुलने का समय","shut":"बंद","map":"Google Maps में खोलें","call":"कॉल करें","photos":"तस्वीरें","needname":"अपना नाम लिखिए।","needitem":"पहले कम से कम एक चीज़ चुनिए।","hiorder":"नमस्ते {shop}, मुझे ऑर्डर करना है:","hibook":"नमस्ते {shop}, मुझे बुकिंग करनी है:","hiask":"नमस्ते {shop}, मुझे इसके बारे में जानना है:","demo":"{shop} को WhatsApp पर यह मैसेज मिलेगा","close":"बंद करें","more":"बढ़ाएँ","less":"घटाएँ"}},"open":"17:30","close":"","closed":[1],"tz":"Asia/Kolkata"};
+const $ = s => document.querySelector(s), cart = {};
+let lang = S.langs[0];
+const T = (k, v = {}) => S.words[lang][k].replace(/\{(\w+)\}/g, (_, n) => v[n]);
+const loc = () => lang + "-IN";
+const cash = n => S.cur + n.toLocaleString(S.cur === "₹" ? "en-IN" : "en-US");
+const mins = s => { const p = s.split(":"); return p[0] * 60 + +p[1]; };
+const clock = s => new Date(2024, 0, 7, ...s.split(":")).toLocaleTimeString(loc(), { hour: "numeric", minute: "2-digit" });
+const dayName = (i, f) => new Date(2024, 0, 7 + i).toLocaleDateString(loc(), { weekday: f });
+
+// Steppers and the running total
+function cell(li) {
+  const i = li.dataset.i, n = cart[i] || 0, box = li.querySelector(".step"), name = S.items[i].name;
+  const had = box.contains(document.activeElement);
+  box.replaceChildren();
+  const make = (text, label, fn, cls) => { const b = document.createElement("button"); b.type = "button"; b.textContent = text; b.setAttribute("aria-label", label + ": " + name); if (cls) b.className = cls; b.onclick = fn; box.append(b); return b; };
+  const set = v => { v ? cart[i] = v : delete cart[i]; cell(li); total(); };
+  let main;
+  if (S.mode === "order" && n) { make("−", T("less"), () => set(n - 1)); const s = document.createElement("b"); s.textContent = n; box.append(s); main = make("+", T("more"), () => set(n + 1)); }
+  else { main = make(n ? T("added") : T("add"), n ? T("added") : T("add"), () => set(n ? 0 : 1), n ? "add on" : "add"); main.setAttribute("aria-pressed", !!n); }
+  if (had) main.focus();
+}
+function total() {
+  const ids = Object.keys(cart), sum = ids.reduce((a, i) => a + (S.items[i].price || 0) * cart[i], 0);
+  $("#picked").replaceChildren(...ids.map(i => { const li = document.createElement("li"), a = document.createElement("span"), b = document.createElement("span"), it = S.items[i]; a.textContent = (cart[i] > 1 ? cart[i] + " × " : "") + it.name; b.textContent = it.price === null ? "" : cash(it.price * cart[i]); li.append(a, b); return li; }));
+  $("#none").textContent = ids.length ? "" : T(innerWidth > 860 ? "empty" : "emptym"); $("#none").hidden = !!ids.length;
+  $("#sum").hidden = !sum; $("#total").textContent = cash(sum); if (ids.length) $("#err").textContent = "";
+  const bar = $("#bar"); bar.dataset.on = ids.length ? 1 : ""; bar.replaceChildren(...[T("your" + S.mode), sum ? cash(sum) : ids.length].map(x => { const s = document.createElement("span"); s.textContent = x; return s; })); showBar();
+}
+let panelSeen = false;
+const showBar = () => { $("#bar").hidden = !$("#bar").dataset.on || panelSeen; };
+new IntersectionObserver(e => { panelSeen = e[0].isIntersecting; showBar(); }).observe($("#panel"));
+
+// Opening hours, worked out in the shop's own time zone
+function hours() {
+  if (!S.open) return;
+  const now = new Date(new Date().toLocaleString("en-US", { timeZone: S.tz })), day = now.getDay(), m = now.getHours() * 60 + now.getMinutes();
+  const o = mins(S.open), late = !!S.close && mins(S.close) <= o, c = (S.close ? mins(S.close) : 1440) + (late ? 1440 : 0), works = d => !S.closed.includes((d + 7) % 7);
+  const isOpen = works(day) && m >= o && m < c || late && works(day - 1) && m + 1440 < c;
+  $("#status").classList.toggle("is-open", isOpen);
+  let k = works(day) && m < o ? 0 : 1; while (k < 8 && !works(day + k)) k++;
+  $("#status").textContent = isOpen ? S.close ? T("open", { t: clock(S.close) }) : T("opennow") : k > 7 ? T("shut") : T("closed", { d: dayName(day + k, "long"), t: clock(S.open) });
+  $("#hours").replaceChildren(...[1, 2, 3, 4, 5, 6, 0].map(d => { const tr = document.createElement("tr"); if (d === day) tr.className = "today"; [dayName(d, "long"), works(d) ? S.close ? clock(S.open) + " – " + clock(S.close) : T("from", { t: clock(S.open) }) : T("shut")].forEach(x => { tr.insertCell().textContent = x; }); return tr; }));
+}
+function paint() {
+  document.documentElement.lang = lang;
+  document.querySelectorAll("[data-t]").forEach(e => { if (!e.closest(".step")) e.textContent = T(e.dataset.t); });
+  document.querySelectorAll("[data-l]").forEach(b => b.setAttribute("aria-pressed", b.dataset.l === lang));
+  document.querySelectorAll("[data-i]").forEach(cell); total(); hours();
+}
+document.querySelectorAll("[data-l]").forEach(b => { b.onclick = () => { lang = b.dataset.l; paint(); }; });
+document.querySelectorAll('a[href^="#"]').forEach(a => a.addEventListener("click", e => { e.preventDefault(); $(a.getAttribute("href")).scrollIntoView(); }));
+
+// The order becomes a WhatsApp message. A sample site only shows the message.
+$("#panel").addEventListener("submit", e => {
+  e.preventDefault();
+  const ids = Object.keys(cart), v = s => $(s) ? $(s).value.trim() : "";
+  if (!ids.length || !v("#who")) { $("#err").textContent = T(ids.length ? "needname" : "needitem"); if (ids.length) $("#who").focus(); return; }
+  const sum = ids.reduce((a, i) => a + (S.items[i].price || 0) * cart[i], 0), out = [T("hi" + S.mode, { shop: S.name }), ""];
+  ids.forEach(i => { const it = S.items[i]; out.push("• " + (S.mode === "order" ? cart[i] + " × " : "") + it.name + (it.note ? " (" + it.note + ")" : "") + (it.price === null ? "" : " = " + cash(it.price * cart[i]))); });
+  if (sum) out.push("", T("total") + ": " + cash(sum));
+  out.push("", T("name") + ": " + v("#who"));
+  if (v("#day")) out.push(new Date(v("#day") + "T00:00").toLocaleDateString(loc(), { weekday: "long", day: "numeric", month: "long" }) + (v("#hour") ? ", " + clock(v("#hour")) : ""));
+  if (v("#more")) out.push(v("#more"));
+  const msg = out.join("\n");
+  if (S.pitch || !S.phone) { $("#demo p").textContent = T("demo", { shop: S.name }); $("#demo pre").textContent = msg; $("#demo").showModal(); }
+  else location.href = "https://wa.me/" + S.phone + "?text=" + encodeURIComponent(msg);
+});
+$("#demo button").onclick = () => $("#demo").close();
+if ($("#day")) { const n = new Date(); $("#day").min = n.getFullYear() + "-" + String(n.getMonth() + 1).padStart(2, "0") + "-" + String(n.getDate()).padStart(2, "0"); }
+paint(); setInterval(hours, 60000); addEventListener("resize", total);
+</script>
+</body>
+</html>
